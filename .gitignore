@@ -1,0 +1,8 @@
+node_modules/
+actions_log.jsonl
+coverage/
+/.env
+/.env.*
+/PROJECT_REVIEW.md
+/alcovia-review.patch
+
